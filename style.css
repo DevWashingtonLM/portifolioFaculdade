@@ -1,0 +1,279 @@
+:root{
+    --cor-primaria: black;
+    --cor-secundaria: white;
+    --cor-tercearia: white;
+}
+body {
+    background-color: var(--cor-tercearia);
+  max-width: auto; 
+  margin: 0 auto;    
+  min-height: 100vh; 
+  padding: 0;        
+}
+* { 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.nav{
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--cor-primaria);
+    color: var(--cor-secundaria);
+}
+
+a{
+    font-size: 25px;
+    color: var(--cor-secundaria);
+}
+a:hover{
+    color: rgb(255, 0, 0);
+}
+.nav-interno{
+    gap: 50px;
+    display: flex;
+    margin-right: 20px;
+}
+h1, h2, h3, h4{
+    color: var(--cor-primaria);
+    margin: 50px;
+    text-align: center;
+}
+.sobreM {
+    margin: 20px;
+    display: grid; 
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 20px; 
+}
+
+.sobre1 {
+    background-color: var(--cor-primaria);
+    color: var(--cor-secundaria);
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+}
+.banner-faculdade{
+    display: flex;
+    justify-content: center;
+}
+.hero{
+    padding: 20px;
+    background-color: var(--cor-primaria);
+    color: var(--cor-secundaria);
+    width: 100%;
+    height: 33%;
+    text-align: center;
+}
+.sobreimg img{
+    border-radius: 100%;
+    width: 300px;
+    height: 300px;
+    aspect-ratio: 16 / 9; 
+
+}
+.sobre1{
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    font-size: 40px;
+}
+.sobreimg {
+    border-radius: 8px;
+    padding: 20px;
+    background-color: var(--cor-primaria);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.formacao{
+    margin: 50px;
+}
+.formacao1{
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid var(--cor-primaria);
+    border-radius: 0; 
+    margin: 50px;
+  
+}
+.sitesIMG img{
+    width: 200px;
+    height: 500px;
+}
+.sitesIMG{
+    display: flex;
+    justify-content: space-around;
+    
+}
+.tech-logos{
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+}
+.tech-logos i{
+    color: var(--cor-primaria);
+    font-size: 40px;
+}
+.contato{
+    margin-top: 100px;
+}
+h1{
+    color: var(--cor-tercearia);
+}
+.form{
+    color: var(--cor-primaria);
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+}
+@media screen and (max-width: 767px) {
+  .nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--cor-primaria);
+    color: var(--cor-secundaria);
+    }
+
+    a{
+        font-size: 25px;
+        color: var(--cor-secundaria);
+    }
+    a:hover{
+        color: rgb(255, 0, 0);
+    }
+    .nav-interno{
+        display: flex;
+        margin: 5%;
+        margin-right: 20px;
+    }
+    h1, h2, h3, h4{
+        color: var(--cor-primaria);
+        margin: 50px;
+        text-align: center;
+    }
+    .sobreM {
+        margin: 20px;
+        display: grid; 
+        grid-template-columns: repeat(1, 1fr); 
+        gap: 20px; 
+    }
+
+    .sobre1 {
+        background-color: var(--cor-primaria);
+        color: var(--cor-secundaria);
+        padding: 20px;
+        text-align: center;
+        border-radius: 8px;
+    }
+    .banner-faculdade{
+        display: flex;
+        justify-content: center;
+    }
+    .hero{
+        padding: 20px;
+        background-color: var(--cor-primaria);
+        color: var(--cor-secundaria);
+        width: 100%;
+        height: 33%;
+        text-align: center;
+    }
+    .sobreimg img{
+        border-radius: 100%;
+        width: 300px;
+        height: 300px;
+        aspect-ratio: 16 / 9; 
+
+    }
+    .sobre1{
+        display: flex;
+        justify-content: left;
+        align-items: center;
+        font-size: 40px;
+    }
+    .sobreimg {
+        border-radius: 8px;
+        padding: 20px;
+        background-color: var(--cor-primaria);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .formacao{
+        margin: 50px;
+    }
+    .formacao1{
+        height: auto;
+        width: auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border: 2px solid var(--cor-primaria);
+        border-radius: 0; 
+        margin: 0px;
+    
+    }
+    .sitesIMG img{
+        width:25%;
+        height: 300px;
+    }
+    .sitesIMG{
+        display: flex;
+        justify-content: space-around;
+        
+    }
+    .tech-logos{
+        display: flex;
+        justify-content: center;
+        justify-content: space-around;
+    }
+    .tech-logos i{
+        color: var(--cor-primaria);
+        font-size: 20px;
+    }
+    .contato{
+        margin-top: 100px;
+    }
+    h1{
+        color: var(--cor-tercearia);
+    }
+    .form{
+        color: var(--cor-primaria);
+        padding: 50px;
+        display: flex;
+        flex-direction: column;
+    }
+    #menu {
+    display: none;
+    }
+
+    #menu.ativo {
+        display: block;
+    }
+
+    button {
+        padding: 10px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+    
+}
+
+@media (min-width: 768px) {
+    
+   
+    #menuBtn {
+        display: none;
+    }
+
+    
+    #menu {
+        display: block;
+    }
+}

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="JavaScript.js">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>Portfólio</title>
+</head>
+<body>
+    
+    <div class="nav">  
+    <button id="menuBtn">☰</button>
+    <nav class="nav-interno" id="menu">
+            <a href="#sobre">Sobre</a>
+            <a href="#formacao">Formação</a>
+            <a href="#Portfolio">Portfólio</a>
+            <a href="#contato">Contato</a>
+            <button id="botao">Dark/White Mode</button>
+            
+    </nav>
+    </div>
+    <hr>
+        <section>
+            <div class="hero">
+                <h1 id="RU">WASHINGTON LUIZ</h1>
+                <p><strong>Desenvolvedor| Estudante de Engenharia de Software</strong></p>
+            </div>
+        </section>
+       
+    <section class="sobre" id="sobre">
+    <h2>Sobre mim</h2>
+
+    <div class="container">
+        <div class="sobreM">
+            <div class="sobreimg">
+                <picture>
+                    <img src="imagens/Perfil.jpeg" alt="Imagem familia" title="imagem familia">
+                </picture>
+            </div>
+            <div class="sobre1">
+                <p>31 Anos | Apaixonado <br> por jogos, rock e Família</p>
+            </div>
+        </div>
+    </div>
+    </section>
+
+    <section class="formacao" id="formacao">
+        <h2>FORMAÇÃO</h2>
+        <div class="container">
+            <div class="sobreM">
+                <div class="formacao1">
+                    <h3><Strong>Introdução ao HTML na Prática - 2025</Strong></h3>
+                </div>
+            <div class="formacao1">
+                <h3><strong>Introdução à Programação Orientada a Objetos <br>(POO) com Python - 2024</strong></h3>
+            </div>
+            <div class="formacao1">
+                <h3><strong>Frmação Lógica de Programação - 2024</strong></h3>
+            </div>
+            <div class="formacao1">
+                <h3><strong>Ensino Médio - 2025</strong></h3>
+                
+            </div>
+            </div>
+            <div class="formacao1 formacao2">
+                <h3><strong>Engenharia de Software <br> (em andamento)</strong></h3>
+            </div>
+            
+        </div>
+        
+
+    </section>
+
+    <section class="Portfolio" id="Portfolio">
+        <h2>Portofólio</h2>
+        <div class="container">
+            <div class="sobreM">
+                <div>
+                    <h4>SITES</h4>
+                    <div class="sitesIMG">
+                        
+                    <img src="imagens/Site1.png" alt="">
+                    <img src="imagens/Site2.png" alt="">
+                    <img src="imagens/Site3.png" alt="">
+                    </div>
+                </div>
+                <div>
+                    <h4>DELIVERY WORDPRESS</h4>
+                    <div class="sitesIMG">
+                        <img src="imagens/delivery1.png" alt="">
+                        <img src="imagens/delivery2.png" alt="">
+                    </div>
+                </div>
+                
+            </div>
+
+        </div>
+        <h2>TECNOLOGIAS</h2>
+        <div class="tech-logos">
+        <i class="fab fa-html5" title="HTML"></i>
+        <i class="fab fa-css3-alt" title="CSS"></i>
+        <i class="fab fa-bootstrap" title="Bootstrap"></i>
+        </div>
+        <br>
+        <div class="tech-logos">
+        <i class="fas fa-wind" title="Tailwind"></i>
+        <i class="fab fa-js" title="JavaScript"></i>
+        <i class="fab fa-wordpress" title="WordPress"></i>
+        <i class="fab fa-php" title="PHP"></i>
+        </div>
+
+    </section>
+
+    <section class="contato" id="contato">
+        
+        <form class="form" id="formulario">
+    <h2>Contato</h2>
+
+    <label>Nome:</label>
+    <input type="text" name="nome" required>
+
+    <label>Telefone:</label>
+    <input type="tel" name="telefone" required>
+
+    <label>Email:</label>
+    <input type="email" name="email" required>
+
+    <label>Breve resumo do assunto:</label>
+    <textarea name="assunto" rows="4" required></textarea>
+
+    <button type="submit" >Enviar</button>
+    </form>
+
+    </section>
+    
+
+
+<script src="script.js"></script>
+</body>
+</html>
